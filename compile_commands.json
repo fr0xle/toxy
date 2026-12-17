@@ -1,0 +1,23 @@
+[
+  {
+    "file": "src/main.cpp",
+    "arguments": [
+      "/usr/bin/clang++",
+      "-std=c++23",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-MMD",
+      "-MP",
+      "-g",
+      "-O0",
+      "-fsanitize=address,undefined",
+      "-c",
+      "src/main.cpp",
+      "-o",
+      "bin/main.o"
+    ],
+    "directory": "/home/froxle/Projects/toxy",
+    "output": "bin/main.o"
+  }
+]
