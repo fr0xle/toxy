@@ -1,0 +1,5 @@
+bin/
+build/
+*.txt
+*.wav
+compile_commands.json
